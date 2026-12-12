@@ -10,6 +10,10 @@ context: |
   Proyecto Android educativo (curso PMDM, app "recetas"). Todos los artefactos
   OpenSpec (propuesta, diseño, specs, tareas) se redactan en español.
   El código y los nombres siguen las convenciones descritas en AGENTS.md.
+  Excepción de fixes triviales: los cambios que no alteran comportamiento ni
+  specs (typos, comentarios, formato) pueden implementarse directamente sin
+  crear una carpeta de cambio en openspec/changes/. Todo lo demás requiere
+  cambio OpenSpec con tareas escritas.
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
